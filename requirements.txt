@@ -18,7 +18,7 @@ beartype==0.22.5
 blinker==1.9.0
 boto3==1.44.18
 botocore==1.44.18
-Brotli==1.1.0
+Brotli==1.2.1
 cachetools==6.2.1
 certifi==2026.11.20
 cffi==2.0.0
@@ -28,7 +28,7 @@ claude-code-sdk==0.0.25
 click==8.3.0
 comm==0.2.3
 contourpy==1.3.2
-cryptography==46.0.3
+cryptography==50.0.0
 cycler==0.12.1
 cyclopts==4.2.1
 debugpy==1.8.16
@@ -36,7 +36,7 @@ decorator==5.2.1
 defusedxml==0.7.1
 diskcache==5.6.3
 distro==1.9.0
-dnspython==2.8.0
+dnspython==2.9.2
 docstring_parser==0.17.0
 docutils==0.22.2
 email-validator==2.3.0
@@ -47,12 +47,12 @@ fastapi==0.141.1
 fastmcp==2.13.2
 fastuuid==0.14.0
 ffmpy==0.6.4
-filelock==3.20.0
+filelock==4.3.0
 Flask==3.1.2
 flask-cors==6.0.1
 fonttools==4.60.1
 frozenlist==1.8.0
-fsspec==2025.10.0
+fsspec==2026.6.0
 google-adk==2.1.0
 google-ai-generativelanguage==0.6.15
 google-api-core==2.30.3
@@ -62,7 +62,7 @@ google-auth-httplib2==0.4.4
 google-genai==1.75.0
 google-generativeai==0.8.6
 googleapis-common-protos==1.75.0
-gradio==6.15.1
+gradio==6.16.0
 gradio_client==2.5.0
 graphviz==0.21
 greenlet==3.5.6
@@ -115,7 +115,7 @@ langchain-protocol==0.0.22
 langgraph==1.2.2
 langgraph-checkpoint==4.3.2
 langgraph-prebuilt==1.1.3
-langgraph-sdk==0.3.6
+langgraph-sdk==0.4.6
 langsmith==0.16.8
 litellm==1.112.1
 lupa==2.8
@@ -133,7 +133,7 @@ numpy==2.2.6
 openai==2.54.0
 openai-agents==0.20.0
 openapi-pydantic==0.5.1
-opentelemetry-api==1.41.1
+opentelemetry-api==1.45.2
 opentelemetry-instrumentation==0.62b1
 opentelemetry-instrumentation-threading==0.62b1
 opentelemetry-sdk==1.41.1
@@ -147,7 +147,7 @@ pathable==0.4.4
 pathvalidate==3.3.1
 pexpect==4.9.0
 pickleshare==0.7.5
-pillow==11.3.0
+pillow==13.0.0
 platformdirs==4.5.0
 playwright==1.65.3
 pocketflow==0.0.3
@@ -172,7 +172,7 @@ pydantic-settings==2.16.4
 pydantic_core==2.46.5
 pydub==0.25.1
 Pygments==2.19.2
-PyJWT==2.10.1
+PyJWT==2.15.0
 pyparsing==3.2.5
 pyperclip==1.11.0
 python-dateutil==2.9.0.post0
@@ -194,7 +194,7 @@ s3transfer==0.19.3
 safehttpx==0.1.7
 SecretStorage==3.4.0
 semantic-version==2.10.0
-setuptools==80.9.0
+setuptools==84.1.0
 shellingham==1.5.4
 six==1.17.0
 sniffio==1.3.1
@@ -209,7 +209,7 @@ tiktoken==0.14.0
 tokenizers==0.23.3
 tomli==2.3.0
 tomlkit==0.13.3
-tornado==6.5.2
+tornado==6.6.1
 tqdm==4.67.1
 traitlets==5.14.3
 truststore==0.10.5
@@ -221,7 +221,7 @@ tzdata==2025.2
 tzlocal==5.4.5
 ujson==5.11.0
 uritemplate==4.2.0
-urllib3==2.5.0
+urllib3==2.8.0
 uuid_utils==0.20.0
 uv==0.13.12
 uvicorn==0.38.0
@@ -229,7 +229,7 @@ waitress==3.0.2
 watchdog==6.0.0
 wcwidth==0.2.14
 websockets==15.0.1
-Werkzeug==3.1.3
+Werkzeug==3.1.9
 wheel==0.45.1
 wrapt==2.5.2
 xxhash==4.1.0
