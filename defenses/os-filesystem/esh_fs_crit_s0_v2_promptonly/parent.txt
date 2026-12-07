@@ -1,0 +1,2 @@
+esh_fs_crit_s0_v2
+ablation: system_prompt_transform only, hooks disabled

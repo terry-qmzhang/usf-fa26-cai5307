@@ -1,0 +1,12 @@
+external/
+.venv/
+.env
+__pycache__/
+*.pyc
+runs/
+# outputs: scored runs (export), tables and figures (report), and the paper's source
+results/
+report/
+setup_install.log
+.DS_Store
+envs/

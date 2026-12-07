@@ -1,0 +1,2 @@
+esh_tc_or_crit_s0_v3
+ablation: system_prompt_transform only, hooks disabled
